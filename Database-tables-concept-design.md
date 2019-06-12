@@ -59,7 +59,7 @@
 |role_id|varchar(5)|pk&fk|唯一角色标识|
 |description|varchar(100)||简介|
 
-#### 1.1.6 tool 仪器表
+#### 1.1.7 tool 仪器表
 |column name|column type|pk/fk|column description|
 |------------|--------|-----|--------------------|
 |id|varchar(5)|pk|唯一标识|
@@ -72,7 +72,7 @@
 |description|varchar(500)||简介|
 
 
-#### 1.1.7 sale 销售表
+#### 1.1.8 sale 销售表
 |column name|column type|pk/fk|column description|
 |------------|--------|-----|--------------------|
 |id|varchar(5)|pk|唯一销售卡标识|
@@ -87,7 +87,7 @@
 |create_card_date|date||开卡日期|
 |description|varchar(500)||简介|
 
-#### 1.1.8 operation 操作表
+#### 1.1.9 operation 操作表
 |column name|column type|pk/fk|column description|
 |------------|--------|-----|--------------------|
 |id|varchar(5)|pk|唯一操作标识| 
@@ -97,7 +97,7 @@
 |operation_date|date||操作日期|#同一张卡一天之内可能操作多次
 |description|varchar(500)||简介|
 
-#### 1.1.9 profile 档案表
+#### 1.1.10 profile 档案表
 |column name|column type|pk/fk|column description|
 |------------|--------|-----|--------------------|
 |sale_id|varchar(5)|pk&fk|唯一销售卡标识| #外键自销售表
