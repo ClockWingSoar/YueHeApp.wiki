@@ -181,7 +181,7 @@ DROP FOREIGN KEY `profile-sale`;
 drop table if exists profile;
 CREATE TABLE `yuehedb`.`profile` (
   `sale_id` VARCHAR(7) NOT NULL,
-  `rest_suite_number` INT NOT NULL,
+  `rest_card_amount` INT NOT NULL,
   `create_profile_date` DATE NULL,
   `description` VARCHAR(100) NULL,
   PRIMARY KEY (`sale_id`),
@@ -191,6 +191,7 @@ CREATE TABLE `yuehedb`.`profile` (
     ON DELETE NO ACTION
     ON UPDATE NO ACTION)
 COMMENT = '档案表';
+
 
 INSERT INTO `yuehedb`.`beautifyskinitem` (`id`, `name`, `price`, `description`) VALUES ('xm001', '表皮斑', 4150, '一般是24900 6次，单价算下来为4150');
 INSERT INTO `yuehedb`.`beautifyskinitem` (`id`, `name`, `price`, `description`) VALUES ('xm002', '真皮斑', 4967, '一般是29800 6次，单价算下来为4967');
@@ -257,9 +258,9 @@ INSERT INTO `yuehedb`.`sale` (`id`, `client_id`, `item_id`, `seller_id`, `item_n
 INSERT INTO `yuehedb`.`sale` (`id`, `client_id`, `item_id`, `seller_id`, `item_number`, `discount`, `employee_premium`, `shop_premium`, `received_amount`, `create_card_date`, `description`) VALUES ('xs00003', 'kh00002', 'xm005', 'yg001', '1', '1', '0', '0', '1000', '2016-10-25', '销售的为产品花青素，同样需要与店家分成，按折扣计算后返回400');
 
 
-INSERT INTO `yuehedb`.`profile` (`sale_id`, `rest_suite_number`, `create_profile_date`, `description`) VALUES ('xs00001', '0', '2016-10-25', '这里作为档案表的一部分，完整部分可在前台构建');
-INSERT INTO `yuehedb`.`profile` (`sale_id`, `rest_suite_number`, `create_profile_date`) VALUES ('xs00002', '0', '2016-10-25');
-INSERT INTO `yuehedb`.`profile` (`sale_id`, `rest_suite_number`, `create_profile_date`) VALUES ('xs00003', '0', '2016-10-25');
+INSERT INTO `yuehedb`.`profile` (`sale_id`, `rest_card_amount`, `create_profile_date`, `description`) VALUES ('xs00001', '0', '2016-10-25', '这里作为档案表的一部分，完整部分可在前台构建');
+INSERT INTO `yuehedb`.`profile` (`sale_id`, `rest_card_amount`, `create_profile_date`) VALUES ('xs00002', '0', '2016-10-25');
+INSERT INTO `yuehedb`.`profile` (`sale_id`, `rest_card_amount`, `create_profile_date`) VALUES ('xs00003', '0', '2016-10-25');
 
 INSERT INTO `yuehedb`.`operation` (`id`, `sale_id`, `operator_id`, `tool_id`, `operation_date`, `description`) VALUES ('cz000001', 'xs00001', 'yg006', 'gj002', '2016-10-25', '钟鑫操作');
 INSERT INTO `yuehedb`.`operation` (`id`, `sale_id`, `operator_id`, `tool_id`, `operation_date`, `description`) VALUES ('cz000002', 'xs00001', 'yg006', 'gj002', '2016-11-22', '钟鑫操作');
