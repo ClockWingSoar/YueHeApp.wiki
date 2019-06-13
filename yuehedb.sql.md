@@ -192,37 +192,9 @@ CREATE TABLE `yuehedb`.`profile` (
     ON UPDATE NO ACTION)
 COMMENT = '档案表';
 
-
-INSERT INTO `yuehedb`.`beautifyskinitem`
-(`id`,
-`name`,
-`price`,
-`description`)
-VALUES
-('xm001',
-'表皮斑',
-4150,
-'一般是24900 6次，单价算下来为4150');
-INSERT INTO `yuehedb`.`beautifyskinitem`
-(`id`,
-`name`,
-`price`,
-`description`)
-VALUES
-('xm002',
-'真皮斑',
-4967,
-'一般是29800 6次，单价算下来为4967');
-INSERT INTO `yuehedb`.`beautifyskinitem`
-(`id`,
-`name`,
-`price`,
-`description`)
-VALUES
-('xm003',
-'代谢',
-4150,
-'一般是24900 6次，单价算下来为4150');
+INSERT INTO `yuehedb`.`beautifyskinitem` (`id`, `name`, `price`, `description`) VALUES ('xm001', '表皮斑', 4150, '一般是24900 6次，单价算下来为4150');
+INSERT INTO `yuehedb`.`beautifyskinitem` (`id`, `name`, `price`, `description`) VALUES ('xm002', '真皮斑', 4967, '一般是29800 6次，单价算下来为4967');
+INSERT INTO `yuehedb`.`beautifyskinitem` (`id`, `name`, `price`, `description`) VALUES ('xm003','代谢',4150,'一般是24900 6次，单价算下来为4150');
 INSERT INTO `yuehedb`.`beautifyskinitem` (`id`, `name`, `price`, `description`) VALUES ('xm004', '混合斑', '4967', '一般是29800 6次，单价算下来为4967，混合斑即为表皮斑+真皮斑');
 INSERT INTO `yuehedb`.`beautifyskinitem` (`id`, `name`, `price`, `description`) VALUES ('xm005', '花青素', '1000', '花青素属于产品，也可算作美肤项目的一种');
 
